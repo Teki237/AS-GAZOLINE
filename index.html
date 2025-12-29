@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>AS Gazoline – Football loisir FSGT</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* HEADER FIXE */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #ff9800;
+      color: white;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .header-container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* POUR COMPENSER LE HEADER FIXE */
+    .spacer {
+      height: 80px;
+    }
+
+    section {
+      padding: 70px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* HERO */
+    .hero {
+      background: #f2f2f2;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    /* RECRUTEMENT */
+    .recruitment {
+      background: #fff3e0;
+    }
+
+    .highlight {
+      font-weight: bold;
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 24px;
+      background: #ff9800;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    /* VALEURS */
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    ul li::before {
+      content: "⚽ ";
+    }
+
+    /* FORMULAIRE */
+    form {
+      background: #f9f9f9;
+      padding: 30px;
+      border-radius: 6px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    form button {
+      margin-top: 20px;
+      padding: 12px;
+      background: #ff9800;
+      color: white;
+      border: none;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <h1>AS Gazoline</h1>
+    <nav>
+      <a href="#club">Le club</a>
+      <a href="#recrutement">Recrutement</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="spacer"></div>
+
+<section class="hero">
+  <div class="container">
+    <h2>Football sérieusement,<br>sans jamais se prendre au sérieux</h2>
+    <p>Plaisir, esprit d’équipe et troisième mi-temps font partie du jeu.</p>
+  </div>
+</section>
+
+<section id="club">
+  <div class="container">
+    <h2>L’AS Gazoline</h2>
+    <p>
+      L’AS Gazoline est un club de football loisir affilié à la FSGT.
+      Ici, on joue pour le plaisir, l’esprit d’équipe et la convivialité,
+      loin des prises de tête.
+    </p>
+  </div>
+</section>
+
+<section id="recrutement" class="recruitment">
+  <div class="container">
+    <h2>Envie de nous rejoindre ?</h2>
+
+    <p class="highlight">
+      35 ans et plus ?  
+      Genou capricieux, souffle court, mais esprit toujours jeune ?
+    </p>
+
+    <p>
+      Football loisir, ambiance saine et troisième mi-temps garantie  
+      (la récupération fait partie de l’entraînement).
+    </p>
+
+    <a href="#contact" class="cta">Je veux rejoindre l’AS Gazoline</a>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Nos valeurs</h2>
+    <ul>
+      <li>Plaisir avant le résultat</li>
+      <li>Respect et esprit d’équipe</li>
+      <li>Football loisir sans pression</li>
+      <li>Convivialité sur et en dehors du terrain</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+
+    <form>
+      <label>Nom</label>
+      <input type="text" placeholder="Ton nom">
+
+      <label>Email</label>
+      <input type="email" placeholder="Ton email">
+
+      <label>Message</label>
+      <textarea rows="5" placeholder="Ton message"></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 AS Gazoline – Football, plaisir et convivialité</p>
+</footer>
+
+</body>
+</html>
